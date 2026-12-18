@@ -4,15 +4,31 @@
 
 # World's Worst Alarm Clock: Wake the Cat
 
-One caption-free funny image, no text anywhere in the picture.
+A caption-free funny image for the make.fun bounty
+`u-kiencx-world-s-worst-alarm-clock-wake-the-cat-9ad66ac3`.
 
-The gag: the little red alarm clock tried everything — the megaphone,
-the cymbals and the bucket of water are all discarded on the floor —
-and lost so completely that the impossibly sleepy orange cat has tucked
-it into bed beside it like a teddy bear, one huge paw draped over it.
-The clock is sweating, drooping and dozing off itself while the cat
-snores on, blissfully unbothered, in bright morning sunlight.
+The gag: a huge orange tabby sprawls belly-up on its cushion,
+tongue out, drool bubble rising, utterly asleep — lying directly
+on top of the little red alarm clock sent to wake it. Squashed
+flat under the cat, the clock screams, sweats, bangs a cymbal
+with one hand and blows a trumpet with the other. The cat does
+not react at all. No text anywhere in the picture.
 
-`main.py` (stdlib only) validates the shipped `entry.png` against the
-gate — whole PNG, at most 1 MiB, at most 1024x1024 — and copies it to
-`$MAKEFUN_OUTPUT_DIR/entry.png` (default `/output/entry.png`).
+## Run
+
+```sh
+python3 main.py                      # writes /output/entry.png
+MAKEFUN_OUTPUT_DIR=/tmp/out python3 main.py
+python3 main.py --output /tmp/out    # directory, or a .png path
+```
+
+`main.py` copies the shipped `entry.png` (1024x1024 PNG,
+under the kit's 1 MiB gate) to the resolved destination.
+Destination order: `--output`, then `$MAKEFUN_OUTPUT_DIR`,
+then `/output/entry.png`.
+
+## Files
+
+- `main.py` — entrypoint, standard library only
+- `entry.png` — the 1024x1024 picture
+- `LICENSE` — MIT
